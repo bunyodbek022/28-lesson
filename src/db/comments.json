@@ -1,0 +1,42 @@
+[
+  {
+    "id": "c2",
+    "post_id": "d2c9f0a1-5e94-4f39-8db3-6d8c9bb3a733",
+    "author_id": "b7adaaac-aaa9-435e-abd7-ba3456ea65d8",
+    "content": "Great insights! I really enjoyed reading this.",
+    "created_at": "2023-10-02T09:15:00Z",
+    "updated_at": "2023-10-02T09:15:00Z"
+  },
+  {
+    "id": "c3",
+    "post_id": "a1b9d4f7-7e0c-4c34-95d9-4d17fbb3e844",
+    "author_id": "6d19b1c4-984a-4648-879c-6bee0af47f6e",
+    "content": "Can you share more details about this topic?",
+    "created_at": "2023-10-03T18:20:00Z",
+    "updated_at": "2023-10-03T18:20:00Z"
+  },
+  {
+    "id": "c4",
+    "post_id": "a1b9d4f7-7e0c-4c34-95d9-4d17fbb3e844",
+    "author_id": "6d19b1c4-984a-4648-879c-6bee0af47f6e",
+    "content": "I don't fully agree, but it's an interesting perspective.",
+    "created_at": "2023-10-04T14:05:00Z",
+    "updated_at": "2023-10-04T14:05:00Z"
+  },
+  {
+    "id": "c5",
+    "post_id": "b6e1c3d8-9a7f-4f6b-8d9c-3e5f7a6c2d55",
+    "author_id": "addb07f9-e47b-4ece-89bc-d2d3d9d1f02b",
+    "content": "Thanks for sharing, this was really helpful!",
+    "created_at": "2023-10-05T20:45:00Z",
+    "updated_at": "2023-10-05T20:45:00Z"
+  },
+  {
+    "id": "11a46060-cbc3-4108-8fa7-30a7852a8645",
+    "post_id": "8f4a7f1e-2b2b-4e1f-9b65-1f3d8a6d9a11",
+    "author_id": "cf329632-4a0d-40ec-acdf-4c1d482a38ca",
+    "content": "Salom.",
+    "created_at": "2025-09-28T07:11:25.863Z",
+    "updated_at": "2025-09-28T07:11:25.863Z"
+  }
+]
