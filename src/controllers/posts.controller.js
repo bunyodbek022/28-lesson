@@ -191,8 +191,13 @@ findOne: async function (req, res, next) {
 },
 liked_by: async function (req, res, next) {
   try {
+  
+    console.log(1);
+    
     const { id } = req.params
     const { userId } = req.body
+
+      console.log(id, userId);
 
     const posts = await db.read(postfile)
     const users = await db.read(userfile)
